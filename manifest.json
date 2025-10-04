@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Tetris Block Game",
+    "version": "1.0",
+    "description": "Classic Tetris game playable in your browser. Control falling blocks to create complete lines and score points!",
+    "author": "Your Name",
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Play Tetris",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        }
+    },
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "permissions": [
+        "storage"
+    ],
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'"
+    }
+}

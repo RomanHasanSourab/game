@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tetris Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🎮 TETRIS</h1>
+            <div class="controls-info">
+                <small>A/D: Move | W: Rotate | S: Drop | P: Pause</small>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="game-board">
+                <canvas id="gameCanvas" width="300" height="515"></canvas>
+                <div id="gameOverScreen" class="game-over hidden">
+                    <h2>GAME OVER!</h2>
+                    <p>Score: <span id="finalScore">0</span></p>
+                    <button id="restartBtn">Play Again</button>
+                </div>
+                <div id="pauseScreen" class="pause-screen hidden">
+                    <h2>PAUSED</h2>
+                    <p>Press P to continue</p>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="score-panel">
+                    <div class="stat">
+                        <label>Score:</label>
+                        <span id="score">0</span>
+                    </div>
+                    <div class="stat">
+                        <label>Level:</label>
+                        <span id="level">1</span>
+                    </div>
+                    <div class="stat">
+                        <label>Lines:</label>
+                        <span id="lines">0</span>
+                    </div>
+                </div>
+
+                <div class="next-piece">
+                    <h3>Next:</h3>
+                    <canvas id="nextCanvas" width="80" height="80"></canvas>
+                </div>
+
+                <div class="controls">
+                    <button id="pauseBtn">Pause</button>
+                    <button id="newGameBtn">New Game</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="tetris.js"></script>
+</body>
+
+</html>
